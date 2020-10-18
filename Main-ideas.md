@@ -18,8 +18,7 @@
 ***
 
 # Architecture
-
-![Architecture](https://github.com/AvaPL/cut.it/blob/master/wiki/images/cut.it.png)
+![Architecture](https://github.com/AvaPL/cut.it/blob/master/wiki/images/cui.it.png)
 
 The image above shows basic idea that can be expanded further in the future. There are two core microservices, one for cutting links and one for retrieving them. This kind of split allows us to scale horizontally most important part - the link store. The demand for this part of app is higher than the part responsible for cutting links.
 

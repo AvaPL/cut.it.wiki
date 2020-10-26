@@ -1,3 +1,3 @@
 # Welcome to the **cut.it** wiki!
 
-Start with [Main ideas page](https://github.com/AvaPL/cut.it/wiki/Main-ideas) to get a sense of the project.
+Start with [Main ideas page](https://github.com/AvaPL/cut.it/wiki/Main-ideas) to get a sense of the project. For instructions for running the project head to [Running the project](https://github.com/AvaPL/cut.it/wiki/Running-the-project). To get more information about interesting solutions that might also be used in other projects take a look at [Common module](https://github.com/AvaPL/cut.it/wiki/Common-module).

@@ -5,4 +5,4 @@ Start with [Main ideas page](https://github.com/AvaPL/cut.it/wiki/Main-ideas) to
 To get more information about interesting solutions implemented in each service take a look at:
 * [Cut link service](https://github.com/AvaPL/cut.it/wiki/Cut-link-service) - cutting links
 * [Link store service](https://github.com/AvaPL/cut.it/wiki/Link-store-service) - storing links and making redirections
-* [Common module](https://github.com/AvaPL/cut.it/wiki/Common-module) - various common and supporting functionalities which can be used even in other projects
+* [Common module](https://github.com/AvaPL/cut.it/wiki/Common-module) - various common and support functionalities, which can be used even in other projects

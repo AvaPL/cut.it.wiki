@@ -15,7 +15,9 @@ Provides a class for obtaining Kafka producers and consumers. Uses [Alpakka Kafk
 Includes common parts needed for services integration like data model, Kafka topics and Elasticsearch indices.
 
 ## Logging
-Logging trait adds [scribe](https://github.com/outr/scribe) logging to a class. It has to be mixed in with App because scribe config is global for a particular microservice. Additionally it allows to change logging level dynamically via GraphQL API. Each class that mixes in Logging trait has a server by default that listens on 0.0.0.0:1065/graphql endpoint. Here the logging level can be changed on the service package level and libraries level. For easier query execution there is also 0.0.0.0:1065/graphiql endpoint with user-friendly interface. Example mutation that changes service package logging level to debug and libraries level to warn:
+Logging trait adds [scribe](https://github.com/outr/scribe) logging to a class. It has to be mixed in with App because scribe config is global for a particular microservice. Additionally it allows to change logging level dynamically via GraphQL API. Each class that mixes in Logging trait has a server by default that listens on 0.0.0.0:1065/graphql endpoint. Here the logging level can be changed on the service package level and libraries level. For easier query execution there is also 0.0.0.0:1065/graphiql endpoint with user-friendly interface. 
+
+Example mutation that changes service package logging level to debug and libraries level to warn:
 ```graphql
 mutation {
   changeLevels(levelsChangeInput: {service: "debug", libraries: "warn"}) {

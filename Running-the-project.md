@@ -13,7 +13,7 @@ Example usage:
 ```
 
 ### `stop.sh`
-Runs `docker-compose down` to stop the project using specified profile used previously in `run.sh`.
+Runs `docker-compose down` to stop the project with specified profile.
 
 Example usage:
 ```bash

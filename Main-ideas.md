@@ -8,12 +8,12 @@
 
 # Technologies
 **cut.it** aims to use the following technologies:
-* Apache Kafka - allows to manage events using messages
-* Elasticsearch - data store which provides fast searching
-* Docker - for managing resilient microservices in containers
-* sbt - building, testing and managing the project modules
-* Angular - delivering user-friendly interface
-* GitHub CI/CD - to automate building, testing and deployment
+* [Apache Kafka](https://kafka.apache.org/) - allows to manage events using messages
+* [Elasticsearch](https://www.elastic.co/elasticsearch/) - data store which provides fast searching
+* [Docker](https://www.docker.com/) - for managing resilient microservices in containers
+* [sbt](https://www.scala-sbt.org/) - building, testing and managing the project modules
+* [Angular](https://angular.io/) - delivering user-friendly interface
+* [GitHub CI/CD](https://docs.github.com/en/free-pro-team@latest/actions/guides/about-continuous-integration) - to automate building, testing and deployment
 
 ***
 

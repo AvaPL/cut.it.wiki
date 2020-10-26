@@ -8,4 +8,4 @@ Link store service has two roles:
 When a Kafka message is received from [Cut link service](https://github.com/AvaPL/cut.it/wiki/Cut-link-service) it is saved to Elasticsearch and indexed.
 
 ## Retrieving a link
-Retrieving a link is implemented as a simple REST endpoint. When the user uses GET on /_id_ endpoint, where _id_ is the id received when cutting a link, the service retrieves a link from Elasticsearch and then redirects the user to related uri.
+Retrieving a link is implemented as a simple REST endpoint. When the user uses GET on /_id_ endpoint, where _id_ is the ID received when cutting a link, the service retrieves a link from Elasticsearch and then redirects the user to related URI.
